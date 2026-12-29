@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Diego 👋
 
-<!--
-**osoriodie/osoriodie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de la Licenciatura en Inteligencia Artificial en UADE (Buenos Aires).
+Terminé primer año y paso a segundo.
 
-Here are some ideas to get you started:
+Busco trabajo en producto y gestión: **AI Product Manager, Product Builder,
+Product Owner o Project Manager**. Me interesa conectar la tecnología con
+problemas reales de las personas y convertir ideas en cosas que funcionan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto destacado
+🃏 [Juego de memoria](https://github.com/osoriodie/juego-memoria-java): Java y Swing, separado en modelo, lógica, persistencia y vista.
+
+## Tecnologías
+Java · Git y GitHub
