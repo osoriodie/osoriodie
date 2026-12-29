@@ -1,6 +1,6 @@
 # Hola, soy Diego 👋
 
-Estudiante de la Licenciatura en Inteligencia Artificial en UADE (Buenos Aires).
+Estudiante de la Licenciatura en Inteligencia Artificial en la Universidad de Palermo (Buenos Aires).
 Terminé primer año y paso a segundo.
 
 Busco trabajo en producto y gestión: **AI Product Manager, Product Builder,
