@@ -7,8 +7,10 @@ Busco trabajo en producto y gestión: **AI Product Manager, Product Builder,
 Product Owner o Project Manager**. Me interesa conectar la tecnología con
 problemas reales de las personas y convertir ideas en cosas que funcionan.
 
-## Proyecto destacado
+## Proyectos destacados
+🎯 [AI Job Scout](https://github.com/osoriodie/ai-job-scout): agente de IA que busca ofertas remotas, analiza el fit con tu CV y redacta el mensaje de postulación.
+
 🃏 [Juego de memoria](https://github.com/osoriodie/juego-memoria-java): Java y Swing, separado en modelo, lógica, persistencia y vista.
 
 ## Tecnologías
-Java · Git y GitHub
+Python · Streamlit · APIs de IA · Java · Git y GitHub
